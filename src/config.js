@@ -1,10 +1,10 @@
-var modeipt = document.getElementById("mode"),
-    predipt = document.getElementById("pred"),
-    highipt = document.getElementById("high"),
-    stylipt = document.getElementById("styl"),
-    example = document.getElementById("ex"),
-    buttons = document.getElementById("buttons"),
-    bradios = document.getElementsByName("emph-styles");
+const modeipt = document.getElementById("mode"),
+      predipt = document.getElementById("pred"),
+      highipt = document.getElementById("high"),
+      stylipt = document.getElementById("styl"),
+      example = document.getElementById("ex"),
+      buttons = document.getElementById("buttons"),
+      bradios = document.getElementsByName("emph-styles");
 
 browser.storage.local.get().then(function(a) {
   modeipt.selectedIndex = a.leia.mode;
@@ -17,7 +17,7 @@ browser.storage.local.get().then(function(a) {
 });
 
 function storeSettings() {
-  var modeval = modeipt.options[modeipt.selectedIndex].value,
+  let modeval = modeipt.options[modeipt.selectedIndex].value,
       predval = predipt.options[predipt.selectedIndex].value,
       highval = highipt.options[highipt.selectedIndex].value,
       stylval = stylipt.value;
@@ -33,7 +33,7 @@ function storeSettings() {
 
 document.getElementById("form").addEventListener("change", function(e) {
   e.preventDefault();
-  for (var i = 0; i < bradios.length; i++) {
+  for (let i = 0; i < bradios.length; i++) {
     bradios[i].checked && (
 	  example.className = bradios[i].id,
 	  stylipt.value = bradios[i].id
@@ -48,4 +48,4 @@ document.getElementById("form").addEventListener("change", function(e) {
     break;
   }
   storeSettings(); 
-},false);
+}, false);
