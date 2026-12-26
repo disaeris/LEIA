@@ -191,11 +191,9 @@ Lingusticae sur Youtube [[1]](https://www.youtube.com/watch?v=Aq2XboD-q_U) [[2]]
 
 [Matti Schneider sur Medium - Point médian final : point d’hyphénation ‧](https://medium.com/@matti_sg_fr/point-m%C3%A9dian-final-point-dhyph%C3%A9nation-3f749c32b659)
 
-[bunkerd.fr - L’écriture inclusive : parlons faits et science](https://www.bunkerd.fr/ecriture-inclusive/)
-
 [Camille H. sur Légothèque - Recommandations pour une écriture inclusive et accessible](https://legothequeabf.wordpress.com/2017/11/07/recommandations-pour-une-ecriture-inclusive-et-accessible/)
 
-[Julie Moynat sur Le Lutin du Web - Écriture inclusive au point médian et accessibilité : avançons vers des solutions](https://www.lelutinduweb.fr/ecriture-inclusive-accessibilite-solutions/)
+[Julie Moynat sur La Lutine du Web - Écriture inclusive au point médian et accessibilité : avançons vers des solutions](https://www.lalutineduweb.fr/ecriture-inclusive-accessibilite-solutions/)
 
 [Framaliste « ecrituresinclusivesaccessibles - Développement de ressources pour une écriture inclusive et accessible »](https://framalistes.org/sympa/info/ecrituresinclusivesaccessibles)
  
